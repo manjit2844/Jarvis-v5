@@ -1,0 +1,3 @@
+# config.py
+
+OPENAI_API_KEY = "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"
